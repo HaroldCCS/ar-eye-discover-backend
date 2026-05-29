@@ -7,7 +7,9 @@ COPY package*.json ./
 RUN npm install --omit=dev --no-audit --no-fund
 
 # Copy source
-COPY server.js models-map.js ./
+COPY server.js ./
+COPY cache/ ./cache/
+COPY services/ ./services/
 
 EXPOSE 3001
 
