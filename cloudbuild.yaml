@@ -41,7 +41,7 @@ steps:
       - '--set-env-vars'
       - 'NODE_ENV=production'
       - '--set-secrets'
-      - 'ANTHROPIC_API_KEY=ANTHROPIC_API_KEY:latest'
+      - 'ANTHROPIC_API_KEY=ANTHROPIC_API_KEY:latest,SKETCHFAB_API_KEY=SKETCHFAB_API_KEY:latest'
       - '--memory'
       - '512Mi'
       - '--cpu'
