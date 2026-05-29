@@ -65,7 +65,7 @@ images:
 
 # Variables de sustitución con valores por defecto
 substitutions:
-  _REGION: 'us-east4'
+  _REGION: 'us-east1'
   _REPOSITORY: 'haroldsoftware'
   _IMAGE_NAME: 'ar-eye-backend'
   _SERVICE_NAME: 'ar-eye-backend'
